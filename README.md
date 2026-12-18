@@ -33,6 +33,11 @@ KeepAwake 是一个轻量的 Windows 托盘工具：它通过 Windows 官方 `Se
 运行需要 Windows 10/11；仓库中的 `build.ps1` 使用系统自带的 .NET Framework 4.x `csc.exe`，无需 Visual Studio、NuGet 或第三方库。
 
 ```powershell
+git clone https://github.com/reverieofnight/KeepAwake.git
+cd KeepAwake
+```
+
+```powershell
 # 只编译：输出 dist\KeepAwake.compile.exe
 powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\build.ps1 -CompileOnly
 
