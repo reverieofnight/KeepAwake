@@ -94,6 +94,12 @@ test.ps1                运行全部自动化测试
 - 2.2：产品更名为 KeepAwake，托盘菜单改为不透明自绘窗体。
 - 2.0/2.1：引入即时生效、紧凑卡片式设置界面与无透明阴影的托盘菜单。
 
+## 灵感来源与致谢
+
+KeepAwake 的立意来源于微软开源项目 [Microsoft PowerToys](https://github.com/microsoft/PowerToys) 中的 [Awake](https://learn.microsoft.com/windows/powertoys/awake) 模块。本项目受其启发，是另一个独立项目，与 Microsoft 或 PowerToys 项目不存在隶属、合作或背书关系。
+
+PowerToys 以 [MIT License](https://github.com/microsoft/PowerToys/blob/main/LICENSE) 发布，Copyright (c) Microsoft Corporation。PowerToys、Awake 等名称及相关权利归其各自权利人所有。为尊重上游工作并预防性满足署名要求，本项目一并附带其许可声明，详见[第三方许可声明](THIRD-PARTY-NOTICES.md)。
+
 ## 贡献
 
 欢迎提交 Issue 和 Pull Request。提交代码前请运行 `test.ps1`，并尽量附上问题复现步骤、Windows 版本以及相关活动日志片段（请先移除日志中不希望公开的本地路径）。参与本项目即表示你的贡献按 MIT 许可证授权。
