@@ -1,0 +1,25 @@
+# Build output and local release packages
+/dist/
+/artifacts/
+/bin/
+/obj/
+*.exe
+*.dll
+*.pdb
+*.zip
+*.nupkg
+
+# Local logs and test output
+*.log
+TestResults/
+
+# Editor and IDE state
+.vs/
+.idea/
+.vscode/
+*.user
+*.suo
+
+# Python caches for optional helper scripts
+__pycache__/
+*.pyc
